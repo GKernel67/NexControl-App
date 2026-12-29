@@ -1,0 +1,41 @@
+FreeRDP tag:       3.32.2
+FreeRDP revision:  97eff6ddfbbfaa8e42a126d362686bd001ff8bdc
+Android NDK:       29.0.14206865
+Android API level: 29
+ABIs:              arm64-v8a armeabi-v7a x86_64
+Dependencies (from FreeRDP cmake/DepVersions.cmake):
+  set(OPENSSL_VERSION "openssl-4.0.1")
+  set(OPENSSL_HASH "SHA256=2db3f3a0d6ea4b59e1f094ace2c8cd536dffb87cdc39084c5afa1e6f7f37dd09")
+  set(CJSON_VERSION "v1.7.19")
+  set(CJSON_HASH "SHA256=7fa616e3046edfa7a28a32d5f9eacfd23f92900fe1f8ccd988c1662f30454562")
+  set(URIPARSER_VERSION "1.0.2")
+  set(URIPARSER_HASH "SHA256=7b2496f9622b4b201186a3d159d278605f1fb7262402a10cc1c0824889798b00")
+
+SHA-256 of outputs:
+  7dcd5d840d4572ea9fec363ddb4e8aa46f73d48fdae1490b7fa640b606f55e48  ./arm64-v8a/libcjson.so
+  636096943fad73509e0ab0d4dc648f1ceed9020d19c7c6d008a4cc81201d5be4  ./arm64-v8a/libcrypto.so
+  58785efe982215761dabc14442f55bc95d38f750c2efe5b883a10dff6735bf9e  ./arm64-v8a/libfreerdp-android.so
+  0193a65228142508598f0e7a9df44b967e59313b5adb69d478c33e8ed079fdec  ./arm64-v8a/libfreerdp-client3.so
+  8c078a1d4d320912d57532752b90488b7904f0b612814228255d4bd272b6eb85  ./arm64-v8a/libfreerdp3.so
+  8f05ec1e914a3b5483e5174850aed3c7d7d67454cb964fecbe5cfebed48925b1  ./arm64-v8a/libnexrdp.so
+  353d08001ce480d42b1dcba3016345e0930078369a9d08a9ebc1bbc03ca76b8f  ./arm64-v8a/libssl.so
+  0fac8ab9d96d789849aad66b70b756ac6bfb9322fd9bb9dbdfbf04777482b2fd  ./arm64-v8a/liburiparser.so
+  50475ecc8dbcc115f513e067395788bbe80fa0b28bc54df28b80dc93ef1dcebb  ./arm64-v8a/libwinpr3.so
+  be5ba6bcdf0e38c914ad842daaa4ce91f7218ab1969328f83a9e1f9c95ea7d16  ./armeabi-v7a/libcjson.so
+  3da8d6f0c6b3a225610b92c5b302ee4222050cafef34e6759de869744d0ca218  ./armeabi-v7a/libcrypto.so
+  42911d98985ba9bdd7d9019b0eb03614c367acb8c63d6d70f74c6ec7d3f5b98b  ./armeabi-v7a/libfreerdp-android.so
+  64829ca009d917c99490be44e8f92714c5ebcee985f79aceb9e26ef4fbaaefe3  ./armeabi-v7a/libfreerdp-client3.so
+  feda750d2248fb3821bb557582876aac760ece473d3c31441f684792b9c012ac  ./armeabi-v7a/libfreerdp3.so
+  a7872287ef118b95c98a95fc9a0f0c6f4046a8a0456c4d4b586f22b486af0f6a  ./armeabi-v7a/libnexrdp.so
+  c7ee299d68756cdca164eb84ae28fe1df3b45929045be9dd0ac914eb3b48cddf  ./armeabi-v7a/libssl.so
+  eebe5998710ebc0f1d86f0167105ef58afa353350bbdc9d67aec5c3848c4a269  ./armeabi-v7a/liburiparser.so
+  cec68792df4db31a29ae9aa47df5c27e21bed7869aaa8d268941ed310edc5888  ./armeabi-v7a/libwinpr3.so
+  1bc9edb0f47cde8a997e0341ae80d78edb1bb6a405fac6be1beed34b1a5feed6  ./x86_64/libcjson.so
+  d915f40e33d779f35021c0396bc4eecaca1b3d8c218bcca2e42579a67a792bc7  ./x86_64/libcrypto.so
+  2fce999ad624c4a7543d3001326fd463582774c209f8fafa5758f8a6c1dabee1  ./x86_64/libfreerdp-android.so
+  1cbffc9fcdf320ad3b3c29ef0a73cdb89a7442996d165c025e014071e473af28  ./x86_64/libfreerdp-client3.so
+  140cf028d10f818f3854b7a3fee3e110735eecb345a3af678a23b1c2422a54bb  ./x86_64/libfreerdp3.so
+  56a4736725d66d7caef8dbefd9cdc612bbbe60cb1fca63554dc859c075d54957  ./x86_64/libnexrdp.so
+  f32c350d9d1aa953dd776572afeff4dd75f87c04262e534da285d54373f72691  ./x86_64/libssl.so
+  cb6270d6376991e509872b025f2a0ee855b7d216ceb73072c678c08b486cd701  ./x86_64/liburiparser.so
+  ed5ff3ed5f3641b3a91a99fa2fad13ca99a85e5ae9f65318ad08d63564ca7174  ./x86_64/libwinpr3.so

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="ssh" android:enabled="true" android:icon="@drawable/ic_shortcut_ssh" android:shortcutShortLabel="@string/shortcut_ssh">
+        <intent android:action="com.nexcontrol.action.SHORTCUT" android:targetPackage="com.nexcontrol.android" android:targetClass="com.nexcontrol.app.MainActivity">
+            <extra android:name="target" android:value="ssh" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="rdp" android:enabled="true" android:icon="@drawable/ic_shortcut_rdp" android:shortcutShortLabel="@string/shortcut_rdp">
+        <intent android:action="com.nexcontrol.action.SHORTCUT" android:targetPackage="com.nexcontrol.android" android:targetClass="com.nexcontrol.app.MainActivity">
+            <extra android:name="target" android:value="rdp" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="sql" android:enabled="true" android:icon="@drawable/ic_shortcut_sql" android:shortcutShortLabel="@string/shortcut_sql">
+        <intent android:action="com.nexcontrol.action.SHORTCUT" android:targetPackage="com.nexcontrol.android" android:targetClass="com.nexcontrol.app.MainActivity">
+            <extra android:name="target" android:value="sql" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="devices" android:enabled="true" android:icon="@drawable/ic_shortcut_devices" android:shortcutShortLabel="@string/shortcut_devices">
+        <intent android:action="com.nexcontrol.action.SHORTCUT" android:targetPackage="com.nexcontrol.android" android:targetClass="com.nexcontrol.app.MainActivity">
+            <extra android:name="target" android:value="devices" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="add" android:enabled="true" android:icon="@drawable/ic_shortcut_add" android:shortcutShortLabel="@string/shortcut_add">
+        <intent android:action="com.nexcontrol.action.SHORTCUT" android:targetPackage="com.nexcontrol.android" android:targetClass="com.nexcontrol.app.MainActivity">
+            <extra android:name="target" android:value="add" />
+        </intent>
+    </shortcut>
+</shortcuts>

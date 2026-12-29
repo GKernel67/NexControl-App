@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="rdp_connecting">Connecting to %1$s…</string>
+    <string name="rdp_authenticating">Signing in…</string>
+    <string name="rdp_session_ended">Session ended</string>
+    <string name="rdp_session_ended_message">The remote desktop session was closed.</string>
+    <string name="rdp_reconnect">Reconnect</string>
+    <string name="rdp_reconnecting">Connection lost. Reconnecting… (attempt %1$d)</string>
+    <string name="rdp_cancel">Cancel</string>
+    <string name="rdp_close">Close</string>
+    <string name="rdp_disconnect">Disconnect</string>
+    <string name="rdp_edit_connection">Edit connection</string>
+    <string name="rdp_mode_touch">Touch mode: tap to click</string>
+    <string name="rdp_mode_mouse">Mouse mode: drag to move the pointer</string>
+    <string name="rdp_ctrl_alt_del">Ctrl+Alt+Del</string>
+    <string name="rdp_full_screen">Full screen</string>
+    <string name="rdp_more">More options</string>
+    <string name="rdp_unavailable_title">Remote desktop is not available on this device</string>
+    <string name="rdp_unavailable_message">NexControl\'s remote desktop engine needs Android 10 or newer.</string>
+
+    <!-- Floating session toolbar -->
+    <string name="rdp_toolbar_move">Move toolbar</string>
+    <string name="rdp_toolbar_collapse">Collapse toolbar</string>
+    <string name="rdp_toolbar_expand">Expand toolbar</string>
+    <string name="rdp_keyboard_show">Show keyboard</string>
+    <string name="rdp_keyboard_hide">Hide keyboard</string>
+    <string name="rdp_mode_switch_to_touch">Mouse mode. Switch to touch mode</string>
+    <string name="rdp_mode_switch_to_mouse">Touch mode. Switch to mouse mode</string>
+    <string name="rdp_extra_keys_show">Show extra keys</string>
+    <string name="rdp_extra_keys_hide">Hide extra keys</string>
+    <string name="rdp_zoom">Zoom, %1$d%%</string>
+    <string name="rdp_zoom_fit">Fit to screen</string>
+    <string name="rdp_zoom_actual">Actual size (1:1)</string>
+    <string name="rdp_zoom_fill">Fill screen</string>
+    <string name="rdp_orientation">Screen orientation</string>
+    <string name="rdp_orientation_auto">Rotate automatically</string>
+    <string name="rdp_orientation_portrait">Portrait</string>
+    <string name="rdp_orientation_landscape">Landscape</string>
+    <string name="rdp_clipboard_share">Share clipboard</string>
+    <string name="rdp_clipboard_on">Clipboard sharing on</string>
+    <string name="rdp_clipboard_off">Clipboard sharing off</string>
+    <string name="rdp_remote_copied">Copied from the remote desktop</string>
+    <string name="rdp_stats">Connection statistics</string>
+    <string name="rdp_low_bandwidth">Low bandwidth mode</string>
+    <string name="rdp_low_bandwidth_switching">Reconnecting with low bandwidth settings…</string>
+    <string name="rdp_low_bandwidth_off">Reconnecting with full quality…</string>
+    <string name="rdp_mouse_capture">Capture physical mouse</string>
+    <string name="rdp_picture_in_picture">Picture-in-picture</string>
+    <string name="rdp_quality_good">Connection quality: good</string>
+    <string name="rdp_quality_fair">Connection quality: fair</string>
+    <string name="rdp_quality_poor">Connection quality: poor</string>
+    <string name="rdp_quality_unknown">Connection quality: measuring</string>
+
+    <!-- Statistics overlay -->
+    <string name="rdp_stats_rtt">Round trip: %1$s</string>
+    <!-- Units after numbers, not countable nouns. -->
+    <string name="rdp_stats_fps" tools:ignore="PluralsCandidate">Frames shown: %1$d fps (%2$d updates/s)</string>
+    <string name="rdp_stats_draw">Frame upload and draw: %1$.1f ms</string>
+    <string name="rdp_stats_codec">Codec: %1$s</string>
+    <string name="rdp_stats_bandwidth">Traffic: ↓ %1$s  ↑ %2$s</string>
+    <string name="rdp_stats_resolution">Remote desktop: %1$d × %2$d</string>
+    <string name="rdp_stats_latency">Input to screen update: %1$s</string>
+    <string name="rdp_stats_ms">%1$d ms</string>
+    <string name="rdp_stats_ms_p90">%1$d ms (90%%: %2$d ms)</string>
+    <string name="rdp_stats_unknown">—</string>
+    <string name="rdp_stats_kbps" tools:ignore="PluralsCandidate">%1$d kbit/s</string>
+    <string name="rdp_stats_mbps">%1$.1f Mbit/s</string>
+
+    <string name="rdp_cert_title">Verify the remote computer</string>
+    <string name="rdp_cert_message">%1$s presented a certificate that is not trusted on this device. Remote desktop servers usually use a self-signed certificate; compare the fingerprint with the server\'s before trusting it.</string>
+    <string name="rdp_cert_mismatch">The certificate is issued to a different name than the address you connect to.</string>
+    <string name="rdp_cert_trust">Trust and connect</string>
+    <string name="rdp_cert_changed_title">Certificate changed</string>
+    <string name="rdp_cert_changed_message">%1$s presented a different certificate than the one you trusted before. This can mean the server was reinstalled — or that someone is intercepting the connection.</string>
+    <string name="rdp_cert_previous">Trusted before</string>
+    <string name="rdp_cert_presented">Presented now</string>
+    <string name="rdp_cert_replace">Replace and connect</string>
+    <string name="rdp_cert_subject">Subject</string>
+    <string name="rdp_cert_issuer">Issuer</string>
+    <string name="rdp_cert_name">Name</string>
+
+    <string name="rdp_credentials_title">Sign in to %1$s</string>
+    <string name="rdp_credentials_gateway_title">Sign in to the gateway</string>
+    <string name="rdp_username">User name</string>
+    <string name="rdp_domain">Domain (optional)</string>
+    <string name="rdp_password">Password</string>
+    <string name="rdp_connect">Connect</string>
+
+    <!-- Extra-keys bar -->
+    <string name="rdp_key_esc">Esc</string>
+    <string name="rdp_key_tab">Tab</string>
+    <string name="rdp_key_ctrl">Ctrl</string>
+    <string name="rdp_key_alt">Alt</string>
+    <string name="rdp_key_shift">Shift</string>
+    <string name="rdp_key_win">Win</string>
+    <string name="rdp_key_del">Del</string>
+    <string name="rdp_key_ins">Ins</string>
+    <string name="rdp_key_prtsc">PrtSc</string>
+    <string name="rdp_key_home">Home</string>
+    <string name="rdp_key_end">End</string>
+    <string name="rdp_key_pgup">PgUp</string>
+    <string name="rdp_key_pgdn">PgDn</string>
+    <string name="rdp_key_fn">Fn</string>
+    <string name="rdp_key_fn_description">Function keys F1 to F12</string>
+    <string name="rdp_key_left">Left</string>
+    <string name="rdp_key_right">Right</string>
+    <string name="rdp_key_up">Up</string>
+    <string name="rdp_key_down">Down</string>
+    <string name="rdp_key_state_off">Off</string>
+    <string name="rdp_key_state_once">On for the next key</string>
+    <string name="rdp_key_state_locked">Locked</string>
+</resources>

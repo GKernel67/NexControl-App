@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_palette">Accent palette</string>
+    <string name="palette_blue">Signal blue</string>
+    <string name="palette_amber">Amber</string>
+    <string name="palette_green">Forest green</string>
+    <string name="palette_violet">Violet</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">Black (AMOLED)</string>
+    <string name="settings_dynamic_color">Use wallpaper colours</string>
+    <string name="settings_reduced_motion">Reduce motion</string>
+    <string name="settings_reduced_motion_desc">Minimise animations throughout the app</string>
+
+    <string name="settings_security">Security</string>
+    <string name="settings_app_lock">App lock</string>
+    <string name="settings_app_lock_desc">Require your PIN to open NexControl</string>
+    <string name="settings_unlock_method">Unlock with</string>
+    <string name="unlock_method_pin">PIN</string>
+    <string name="unlock_method_pin_fingerprint">PIN + fingerprint</string>
+    <string name="unlock_method_pin_face">PIN + face</string>
+    <string name="unlock_method_pin_biometrics">PIN + biometrics</string>
+    <string name="settings_biometric_not_enrolled">Set up a fingerprint on this phone to open NexControl with it.</string>
+    <string name="settings_biometrics_changed">Biometrics were changed on this device, so biometric unlock was turned off. Choose it above to turn it back on.</string>
+    <string name="settings_require_unlock">Require unlock for sensitive actions</string>
+    <string name="settings_require_unlock_desc">Ask for your PIN or biometrics again before exporting a backup, changing the PIN or turning the app lock off</string>
+    <string name="reauth_title">Confirm it\'s you</string>
+    <string name="settings_lock_timeout">Lock after</string>
+    <string name="lock_immediately">Immediately</string>
+    <string name="lock_1">1 minute</string>
+    <string name="lock_5">5 minutes</string>
+    <string name="lock_15">15 minutes</string>
+    <string name="lock_never">Never</string>
+    <string name="settings_change_pin">Change PIN</string>
+    <string name="settings_secure_screen">Hide content in app switcher</string>
+    <string name="settings_secure_screen_desc">Also blocks screenshots and screen recording of NexControl</string>
+    <string name="settings_vault">Credential vault</string>
+    <string name="vault_strongbox">Protected by StrongBox secure hardware</string>
+    <string name="vault_tee">Protected by the device\'s trusted execution environment</string>
+    <string name="vault_software">Software-protected key (no secure hardware available)</string>
+    <string name="vault_unknown">Protection level unknown</string>
+    <string name="settings_lock_now">Lock now</string>
+
+    <string name="settings_terminal">Terminal</string>
+    <string name="settings_suggestions">Command suggestions</string>
+    <string name="settings_suggestions_desc">Suggest commands, sub-commands and options while typing</string>
+    <string name="settings_suggestions_history">Learn from my command history</string>
+    <string name="settings_suggestions_history_desc">Stored only on this device; commands that look like they contain secrets are skipped</string>
+    <string name="settings_clear_history">Clear command history</string>
+    <string name="settings_history_cleared">Command history cleared</string>
+    <string name="settings_database">Database</string>
+    <string name="settings_safe_mode">Safe mode for new connections</string>
+    <string name="settings_safe_mode_desc">Ask for confirmation before destructive SQL</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="notif_connectivity">Server reachability</string>
+    <string name="notif_database">Database problems</string>
+    <string name="notif_devices">Device changes</string>
+    <string name="notif_automation">Routine results</string>
+    <string name="notif_sessions">Background sessions</string>
+    <string name="notif_permission">Allow notifications</string>
+    <string name="notif_permission_desc">Android needs your permission before NexControl can show notifications</string>
+
+    <string name="settings_data">Data</string>
+    <string name="settings_credentials">Credentials &amp; keys</string>
+    <string name="settings_credentials_desc">Saved passwords, tokens and SSH keys</string>
+    <string name="settings_known_hosts">Trusted hosts</string>
+    <string name="settings_known_hosts_desc">SSH host keys and remote desktop certificates you have accepted</string>
+    <string name="settings_backup">Backup &amp; restore</string>
+    <string name="settings_backup_desc">Encrypted export of connections, devices, routines and settings</string>
+    <string name="settings_diagnostics">Diagnostics</string>
+    <string name="settings_diagnostics_desc">Create a sanitised report for troubleshooting</string>
+    <string name="settings_advanced">Show advanced settings</string>
+    <string name="settings_advanced_desc">Reveal technical options in editors and screens</string>
+    <string name="settings_about">About NexControl</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_privacy">NexControl has no analytics, no telemetry and no cloud account. Your configuration stays on this device unless you export it.</string>
+    <string name="settings_licenses">Open source licences</string>
+
+    <!-- PIN -->
+    <string name="pin_create_title">Create a PIN</string>
+    <string name="pin_create_message">Use 4–12 digits. You\'ll need it to open NexControl.</string>
+    <string name="pin_confirm_title">Confirm your PIN</string>
+    <string name="pin_mismatch">PINs do not match. Try again.</string>
+    <string name="pin_set">App lock enabled</string>
+    <string name="pin_enter">Enter your PIN</string>
+    <string name="pin_wrong">Incorrect PIN</string>
+    <string name="pin_locked_out">Too many attempts. Try again in %1$d s.</string>
+    <string name="pin_digit">%1$d</string>
+    <string name="pin_delete">Delete digit</string>
+    <string name="pin_submit">Unlock</string>
+    <string name="pin_entered">%1$d of up to 12 digits entered</string>
+    <string name="pin_pad_label">PIN pad</string>
+    <string name="pin_use_biometric">Use biometrics</string>
+    <string name="biometric_use_fingerprint">Use fingerprint</string>
+    <string name="biometric_use_face">Use face unlock</string>
+    <string name="lock_biometric_lockout">Too many attempts, use your PIN</string>
+    <string name="lock_biometrics_changed">Biometrics were changed on this device. Unlock with your PIN to turn biometric unlock back on.</string>
+    <string name="reenable_biometrics_title">Turn biometric unlock back on?</string>
+    <string name="reenable_biometrics_message">Biometrics were changed on this device, so NexControl turned biometric unlock off. Turn it on again with the fingerprints or face enrolled now.</string>
+    <string name="reenable_biometrics_enrol_first">Biometrics were changed on this device, so NexControl turned biometric unlock off. Enrol a fingerprint in your phone\'s settings to use it again.</string>
+    <string name="reenable_biometrics_confirm">Turn on</string>
+    <string name="action_not_now">Not now</string>
+    <string name="biometric_offer_title">Unlock with biometrics?</string>
+    <string name="biometric_offer_message_fingerprint">Open NexControl with your fingerprint instead of typing your PIN. Your PIN always works too.</string>
+    <string name="biometric_offer_message_face">Open NexControl with your face instead of typing your PIN. Your PIN always works too.</string>
+    <string name="biometric_offer_message_generic">Open NexControl with your fingerprint or face instead of typing your PIN. Your PIN always works too.</string>
+    <string name="biometric_offer_enable">Enable</string>
+    <string name="biometric_offer_not_enrolled">No fingerprint is set up on this phone yet. Set one up, then come back here to enable it.</string>
+    <string name="biometric_set_up_fingerprint">Set up fingerprint</string>
+    <string name="biometric_weak_face">Face unlock on this phone isn\'t secure enough for NexControl; fingerprint works.</string>
+    <string name="biometric_enable_lockout">Too many attempts. Try again later, or turn it on in Settings › Security.</string>
+    <string name="biometric_enable_unavailable">Biometrics aren\'t available right now.</string>
+    <string name="biometric_enable_failed">Couldn\'t turn on biometric unlock. Try again.</string>
+    <string name="lock_title">NexControl is locked</string>
+    <string name="pin_continue">Continue</string>
+    <string name="disable_lock_title">Turn off app lock?</string>
+    <string name="disable_lock_message">Anyone with access to this unlocked phone will be able to open your saved connections.</string>
+    <string name="disable_lock_confirm">Turn off</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome">Welcome to NexControl</string>
+    <string name="onboarding_tagline">Your infrastructure, anywhere.</string>
+    <string name="onboarding_one_place">One place for SSH, remote desktops, databases, IoT devices and automation.</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_security_title">Protect your connections</string>
+    <string name="onboarding_security_message">Passwords and keys are encrypted with a key kept in your device\'s secure hardware. Add an app lock so nobody else can open them.</string>
+    <string name="onboarding_set_pin">Set up app lock</string>
+    <string name="onboarding_skip">Not now</string>
+    <string name="onboarding_first_title">Add your first connection</string>
+    <string name="onboarding_first_message">You can add more at any time from Connections.</string>
+    <string name="onboarding_iot_title">Smart home and IoT (optional)</string>
+    <string name="onboarding_iot_message">Connect an MQTT broker, Home Assistant, Shelly or Tasmota devices later from the Devices tab.</string>
+    <string name="onboarding_finish">Start using NexControl</string>
+    <string name="onboarding_skip_all">Skip</string>
+    <string name="onboarding_kind_ssh">Terminal access to Linux, BSD and macOS servers</string>
+    <string name="onboarding_kind_rdp">Windows and Linux desktops</string>
+    <string name="onboarding_kind_db">PostgreSQL, MySQL, MariaDB, SQLite, Redis</string>
+
+    <!-- Credentials -->
+    <string name="credentials_title">Credentials &amp; keys</string>
+    <string name="credentials_empty_title">No saved credentials</string>
+    <string name="credentials_empty_message">Passwords and keys you save with a connection appear here. Generate an SSH key to get started.</string>
+    <string name="credentials_generate">Generate SSH key</string>
+    <string name="credentials_generated">Key generated. Copy the public key to your server.</string>
+    <string name="credentials_key_name">Key name</string>
+    <string name="credentials_in_use">In use — remove it from all connections first</string>
+    <string name="credentials_delete_title">Delete \"%1$s\"?</string>
+    <string name="credentials_delete_message">The secret is erased from the vault permanently.</string>
+    <string name="credential_kind_password">Password</string>
+    <string name="credential_kind_key">SSH private key</string>
+    <string name="credential_kind_token">Access token</string>
+    <string name="credential_kind_certificate">Certificate</string>
+    <string name="copy_public_key">Copy public key</string>
+    <string name="public_key_copied">Public key copied</string>
+
+    <!-- Known hosts -->
+    <string name="known_hosts_title">Trusted hosts</string>
+    <string name="known_hosts_empty_title">No trusted hosts yet</string>
+    <string name="known_hosts_empty_message">When you connect to a server for the first time and accept its identity, it is listed here.</string>
+    <string name="known_hosts_remove_title">Forget %1$s?</string>
+    <string name="known_hosts_remove_message">You will be asked to verify this host\'s identity again on the next connection.</string>
+    <string name="known_hosts_remove">Forget</string>
+
+    <!-- Backup -->
+    <string name="backup_title">Backup &amp; restore</string>
+    <string name="backup_export">Export encrypted backup</string>
+    <string name="backup_export_desc">Everything in the file is encrypted with your passphrase (AES-256-GCM, Argon2id). There is no unencrypted export.</string>
+    <string name="backup_passphrase">Backup passphrase</string>
+    <string name="backup_passphrase_confirm">Confirm passphrase</string>
+    <string name="backup_passphrase_hint">At least 10 characters. It cannot be recovered — store it safely.</string>
+    <string name="backup_passphrase_short">Use at least 10 characters</string>
+    <string name="backup_passphrase_mismatch">Passphrases do not match</string>
+    <string name="backup_include_secrets">Include passwords and keys</string>
+    <string name="backup_include_secrets_desc">Encrypted inside the backup. Leave off to export configuration only.</string>
+    <string name="backup_create">Create backup file</string>
+    <string name="backup_done">Backup saved</string>
+    <string name="backup_import">Restore from backup</string>
+    <string name="backup_import_desc">Items in the backup are added or updated. Nothing on this device is deleted.</string>
+    <string name="backup_choose_file">Choose backup file</string>
+    <string name="backup_open">Open backup</string>
+    <string name="backup_summary">This backup contains %1$d connections, %2$d devices, %3$d routines and %4$d snippets, with secrets for %5$d credentials.</string>
+    <string name="backup_restore">Restore</string>
+    <string name="backup_restored">Backup restored</string>
+    <string name="backup_failed">%1$s</string>
+    <string name="backup_working">Working… key derivation takes a moment by design.</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_title">Diagnostics</string>
+    <string name="diagnostics_explanation">This report contains app and device details and recent log messages. Passwords, keys, tokens and SQL secrets are never logged; review it before sharing.</string>
+    <string name="diagnostics_mask">Mask IP addresses and e-mail addresses</string>
+    <string name="diagnostics_share">Share report</string>
+    <string name="diagnostics_copy">Copy</string>
+    <string name="diagnostics_copied">Report copied</string>
+    <string name="diagnostics_clear">Clear log</string>
+
+    <!-- About -->
+    <string name="licenses_title">Open source licences</string>
+</resources>

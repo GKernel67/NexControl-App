@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nex_brand">#2C5FCC</color>
+    <color name="nex_brand_dark">#0B4396</color>
+    <color name="nex_background_light">#F7F8FB</color>
+    <color name="nex_background_dark">#0F1217</color>
+    <color name="nex_icon_background">#0F1217</color>
+    <color name="nex_icon_accent">#6ED8C7</color>
+</resources>

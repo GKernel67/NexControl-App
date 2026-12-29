@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_connectivity">Server reachability</string>
+    <string name="channel_connectivity_desc">Alerts when saved servers become unreachable</string>
+    <string name="channel_database">Database</string>
+    <string name="channel_database_desc">Database connection problems and long-running queries</string>
+    <string name="channel_devices">Devices</string>
+    <string name="channel_devices_desc">Smart device state changes and offline alerts</string>
+    <string name="channel_automation">Automations</string>
+    <string name="channel_automation_desc">Routine results and routine notifications</string>
+    <string name="channel_sessions">Active sessions</string>
+    <string name="channel_sessions_desc">Keeps SSH and remote desktop sessions connected in the background</string>
+    <string name="biometric_title">Unlock NexControl</string>
+    <string name="biometric_subtitle">Confirm it\'s you to access your connections</string>
+    <string name="biometric_negative">Use PIN</string>
+    <string name="biometric_enable_title">Turn on biometric unlock</string>
+    <string name="biometric_enable_subtitle">Confirm that it works before NexControl relies on it</string>
+    <string name="biometric_cancel">Cancel</string>
+    <string name="biometric_confirm_title">Confirm it\'s you</string>
+    <string name="biometric_confirm_subtitle">Required for this sensitive action</string>
+    <string name="sessions_notification_title">Remote sessions active</string>
+    <string name="sessions_notification_text">SSH: %1$d · Remote desktop: %2$d</string>
+</resources>

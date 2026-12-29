@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_title">NexControl</string>
+    <string name="home_search">Search everything</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_quick_actions">Quick actions</string>
+    <string name="home_status">System status</string>
+    <string name="home_favorites">Favourites</string>
+    <string name="home_recent">Recent</string>
+    <string name="home_offline_title">You\'re offline</string>
+    <string name="home_offline_message">Saved connections, devices and routines are still available. Connecting to remote systems needs a network.</string>
+    <string name="home_network_vpn">Connected via VPN</string>
+    <string name="home_network_wifi">Wi-Fi</string>
+    <string name="home_network_cellular">Mobile data</string>
+    <string name="home_network_ethernet">Ethernet</string>
+    <string name="home_network_other">Online</string>
+    <string name="home_network_offline">Offline</string>
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <plurals name="home_hero_summary">
+        <item quantity="one">%d saved connection</item>
+        <item quantity="other">%d saved connections</item>
+    </plurals>
+    <string name="home_nothing_running">Nothing running right now</string>
+    <string name="home_today">Today</string>
+    <string name="home_yesterday">Yesterday</string>
+    <string name="home_connect_to">Connect to %1$s</string>
+    <string name="home_favorite_devices">Favourite devices and routines</string>
+
+    <string name="quick_ssh">SSH</string>
+    <string name="quick_rdp">Remote desktop</string>
+    <string name="quick_sql">SQL</string>
+    <string name="quick_web">Web pages</string>
+    <string name="quick_devices">Devices</string>
+    <string name="quick_add">Add connection</string>
+
+    <string name="stat_ssh">SSH sessions</string>
+    <string name="stat_rdp">Desktop sessions</string>
+    <string name="stat_db">Database sessions</string>
+    <string name="stat_devices">Devices online</string>
+    <string name="stat_devices_value">%1$d of %2$d</string>
+    <string name="stat_routines">Active routines</string>
+
+    <string name="home_welcome_title">Welcome to NexControl</string>
+    <string name="home_welcome_message">Add your first server, desktop, database or smart device to see it here.</string>
+    <string name="home_no_recent">Connections you open appear here.</string>
+
+    <string name="search_title">Search</string>
+    <string name="search_placeholder">Servers, databases, devices, routines…</string>
+    <string name="search_hint_title">Find anything</string>
+    <string name="search_hint_message">Try \"production\", \"postgres\", \"living room\" or \"ssh\".</string>
+    <string name="search_no_results">Nothing matches \"%1$s\"</string>
+    <string name="search_connections">Connections</string>
+    <string name="search_devices">Devices</string>
+    <string name="search_routines">Routines</string>
+    <string name="search_snippets">Snippets</string>
+    <string name="search_routine_enabled">Enabled</string>
+    <string name="search_routine_disabled">Disabled</string>
+</resources>

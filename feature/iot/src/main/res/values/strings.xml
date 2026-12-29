@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hub screen -->
+    <string name="iot_connecting">Connecting to Home Assistant…</string>
+    <string name="iot_reconnecting">Connection lost – reconnecting (attempt %1$d)…</string>
+    <string name="iot_search">Search entities</string>
+    <string name="iot_filter_all">All</string>
+    <string name="iot_filter_lights">Lights</string>
+    <string name="iot_filter_switches">Switches</string>
+    <string name="iot_filter_climate">Climate</string>
+    <string name="iot_filter_covers">Covers &amp; locks</string>
+    <string name="iot_filter_media">Media</string>
+    <string name="iot_filter_sensors">Sensors</string>
+    <string name="iot_filter_scenes">Scenes &amp; scripts</string>
+    <string name="iot_filter_other">Other</string>
+    <string name="iot_no_area">No area</string>
+    <string name="iot_no_entities_title">Nothing to show</string>
+    <string name="iot_no_entities_message">No entities match your search or filter.</string>
+    <string name="iot_clear_filters">Clear filters</string>
+    <string name="iot_open_dashboard">Open Home Assistant dashboard</string>
+    <string name="iot_edit_hub">Edit hub</string>
+    <string name="iot_disconnect">Disconnect</string>
+    <string name="iot_more">More options</string>
+    <string name="iot_details">Details</string>
+    <string name="iot_cert_title">Untrusted certificate</string>
+    <string name="iot_cert_message">This server\'s certificate is not signed by an authority your phone trusts. Trust it only if this fingerprint matches the certificate of your Home Assistant server.</string>
+    <string name="iot_cert_trust">Trust and connect</string>
+    <string name="iot_auth_hint">Create a long-lived access token in Home Assistant (your profile → Security) and save it in this hub\'s settings.</string>
+
+    <!-- Entity states -->
+    <string name="iot_state_on">On</string>
+    <string name="iot_state_off">Off</string>
+    <string name="iot_state_unavailable">Unavailable</string>
+    <string name="iot_state_unknown">Unknown</string>
+    <string name="iot_state_open">Open</string>
+    <string name="iot_state_closed">Closed</string>
+    <string name="iot_state_opening">Opening</string>
+    <string name="iot_state_closing">Closing</string>
+    <string name="iot_state_locked">Locked</string>
+    <string name="iot_state_unlocked">Unlocked</string>
+    <string name="iot_state_locking">Locking</string>
+    <string name="iot_state_unlocking">Unlocking</string>
+    <string name="iot_state_playing">Playing</string>
+    <string name="iot_state_paused">Paused</string>
+    <string name="iot_state_idle">Idle</string>
+    <string name="iot_state_detected">Detected</string>
+    <string name="iot_state_clear">Clear</string>
+    <string name="iot_state_on_percent">On · %1$d%%</string>
+    <string name="iot_state_position">Open · %1$d%%</string>
+    <string name="iot_state_climate">%1$s · now %2$s</string>
+
+    <!-- Controls -->
+    <string name="iot_power">Power</string>
+    <string name="iot_brightness">Brightness</string>
+    <string name="iot_color_temp">Colour temperature</string>
+    <string name="iot_color">Colour</string>
+    <string name="iot_color_preset">Set colour to %1$s</string>
+    <string name="iot_color_red">red</string>
+    <string name="iot_color_orange">orange</string>
+    <string name="iot_color_yellow">yellow</string>
+    <string name="iot_color_green">green</string>
+    <string name="iot_color_cyan">cyan</string>
+    <string name="iot_color_blue">blue</string>
+    <string name="iot_color_purple">purple</string>
+    <string name="iot_color_white">white</string>
+    <string name="iot_speed">Speed</string>
+    <string name="iot_speed_off">Off</string>
+    <string name="iot_position">Position</string>
+    <string name="iot_mode">Mode</string>
+    <string name="iot_target_temp">Target temperature</string>
+    <string name="iot_temp_down">Lower target temperature</string>
+    <string name="iot_temp_up">Raise target temperature</string>
+    <string name="iot_volume">Volume</string>
+    <string name="iot_mute">Mute</string>
+    <string name="iot_value">Value</string>
+    <string name="iot_open">Open</string>
+    <string name="iot_close">Close</string>
+    <string name="iot_stop">Stop</string>
+    <string name="iot_lock">Lock</string>
+    <string name="iot_unlock">Unlock</string>
+    <string name="iot_unlock_confirm_title">Unlock %1$s?</string>
+    <string name="iot_unlock_confirm_message">The lock will open right away.</string>
+    <string name="iot_run">Run</string>
+    <string name="iot_press">Press</string>
+    <string name="iot_start">Start</string>
+    <string name="iot_return_dock">Return to dock</string>
+    <string name="iot_play_pause">Play or pause</string>
+    <string name="iot_next">Next track</string>
+    <string name="iot_previous">Previous track</string>
+    <string name="iot_hvac_off">Off</string>
+    <string name="iot_hvac_heat">Heat</string>
+    <string name="iot_hvac_cool">Cool</string>
+    <string name="iot_hvac_heat_cool">Heat/cool</string>
+    <string name="iot_hvac_auto">Auto</string>
+    <string name="iot_hvac_dry">Dry</string>
+    <string name="iot_hvac_fan_only">Fan</string>
+    <string name="iot_add_device">Add to my devices</string>
+    <string name="iot_remove_device">Remove from my devices</string>
+    <string name="iot_added">“%1$s” added to your devices</string>
+    <string name="iot_action_failed">Couldn\'t change “%1$s”</string>
+    <string name="iot_last_changed">Changed %1$s</string>
+    <string name="iot_attributes">Attributes</string>
+
+    <!-- Devices -->
+    <string name="devices_title">Devices</string>
+    <string name="devices_empty_title">No devices yet</string>
+    <string name="devices_empty_message">Open a Home Assistant hub and choose “Add to my devices” on the lights, switches and sensors you use most.</string>
+    <string name="devices_add_hub">Add Home Assistant hub</string>
+    <string name="devices_open_hub">Open %1$s</string>
+    <string name="devices_other_room">Other</string>
+    <string name="devices_no_adapter">%1$s isn\'t supported yet</string>
+    <string name="devices_hub_offline">Hub not connected</string>
+    <string name="devices_hubs">Hubs</string>
+</resources>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="terminal_description">Terminal</string>
+    <string name="ssh_title">SSH</string>
+    <string name="ssh_sessions">SSH sessions</string>
+    <string name="ssh_new_session">New session</string>
+    <string name="ssh_no_sessions_title">No active SSH sessions</string>
+    <string name="ssh_no_sessions_message">Open a saved server or quick-connect to any host.</string>
+    <string name="ssh_no_connections_title">No SSH connections yet</string>
+    <string name="ssh_no_connections_message">Connect securely to your servers from anywhere.</string>
+    <string name="ssh_add_connection">Add SSH connection</string>
+    <string name="ssh_quick_connect">Quick connect</string>
+    <string name="ssh_quick_connect_hint">user@host or user@host:port</string>
+    <string name="ssh_quick_connect_invalid">Use the form user@host or user@host:port</string>
+    <string name="ssh_saved_connections">Saved SSH connections</string>
+    <string name="ssh_connect">Connect</string>
+
+    <string name="ssh_connecting">Connecting…</string>
+    <string name="ssh_session_ended">Session ended</string>
+    <string name="ssh_reconnect">Reconnect</string>
+    <string name="ssh_close_session">Close session</string>
+    <string name="ssh_action_search">Search output</string>
+    <string name="ssh_action_snippets">Snippets</string>
+    <string name="ssh_action_more">More</string>
+    <string name="ssh_action_paste">Paste</string>
+    <string name="ssh_action_copy_all">Copy all output</string>
+    <string name="ssh_action_clear">Clear screen</string>
+    <string name="ssh_action_rename">Rename session</string>
+    <string name="ssh_action_duplicate">Duplicate session</string>
+    <string name="ssh_action_disconnect">Disconnect</string>
+    <string name="ssh_action_close_all">Close all sessions</string>
+    <string name="ssh_action_save">Save as connection</string>
+    <string name="ssh_action_font_bigger">Larger text</string>
+    <string name="ssh_action_font_smaller">Smaller text</string>
+    <string name="ssh_font_size">Text size %1$d</string>
+    <string name="ssh_full_screen">Full screen</string>
+    <string name="ssh_exit_full_screen">Exit full screen</string>
+    <string name="ssh_session_actions">Session actions</string>
+    <string name="ssh_action_keyboard">Show keyboard</string>
+    <string name="ssh_copied">Copied to clipboard</string>
+    <string name="ssh_saved">Saved as connection</string>
+    <string name="ssh_rename_title">Rename session</string>
+    <string name="ssh_session_name">Session name</string>
+    <string name="ssh_close_all_title">Close all sessions?</string>
+    <string name="ssh_close_all_message">Every open SSH session is disconnected. Programs running in them stop unless you use tmux or screen.</string>
+    <string name="ssh_paste_title">Paste multiple lines?</string>
+    <string name="ssh_paste_message">This text contains line breaks. Each line may run as a command immediately.</string>
+    <string name="ssh_paste_confirm">Paste and run</string>
+
+    <string name="ssh_search_placeholder">Find in output</string>
+    <string name="ssh_search_count">%1$d of %2$d</string>
+    <string name="ssh_search_none">No matches</string>
+    <string name="ssh_search_next">Next match</string>
+    <string name="ssh_search_previous">Previous match</string>
+    <string name="ssh_search_close">Close search</string>
+
+    <string name="ssh_hostkey_unknown_title">Verify host identity</string>
+    <string name="ssh_hostkey_unknown_message">This is the first connection to %1$s. Compare this fingerprint with the server\'s (for example: ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub) before trusting it.</string>
+    <string name="ssh_hostkey_trust">Trust and connect</string>
+    <string name="ssh_hostkey_changed_title">Warning: host identity changed</string>
+    <string name="ssh_hostkey_changed_message">The key presented by %1$s does not match the trusted key. If the server was not reinstalled or re-keyed, someone may be intercepting this connection. Do not continue unless you have verified the new fingerprint.</string>
+    <string name="ssh_hostkey_previous">Previously trusted</string>
+    <string name="ssh_hostkey_presented">Presented now</string>
+    <string name="ssh_hostkey_replace">Replace key and connect</string>
+    <string name="ssh_password_title">Sign in to %1$s</string>
+
+    <string name="key_esc">Esc</string>
+    <string name="key_tab">Tab</string>
+    <string name="key_ctrl">Ctrl</string>
+    <string name="key_alt">Alt</string>
+    <string name="key_home">Home</string>
+    <string name="key_end">End</string>
+    <string name="key_pgup">PgUp</string>
+    <string name="key_pgdn">PgDn</string>
+    <string name="key_ins">Ins</string>
+    <string name="key_del">Del</string>
+    <string name="key_up">Up arrow</string>
+    <string name="key_down">Down arrow</string>
+    <string name="key_left">Left arrow</string>
+    <string name="key_right">Right arrow</string>
+    <string name="key_fn">Fn</string>
+    <string name="key_ctrl_c">Ctrl+C (interrupt)</string>
+    <string name="key_ctrl_d">Ctrl+D (end of input)</string>
+    <string name="key_ctrl_z">Ctrl+Z (suspend)</string>
+    <string name="key_modifier_on">%1$s active</string>
+
+    <string name="suggestions_label">Command suggestions</string>
+    <string name="suggestions_dismiss">Dismiss suggestions</string>
+
+    <string name="snippets_title">Snippets</string>
+    <string name="snippets_empty">Save commands you run often to insert them with one tap. Snippets can also be run by automations.</string>
+    <string name="snippets_add">New snippet</string>
+    <string name="snippets_name">Name</string>
+    <string name="snippets_command">Command</string>
+    <string name="snippets_insert">Insert</string>
+    <string name="snippets_run">Run</string>
+    <string name="snippets_delete">Delete snippet</string>
+</resources>

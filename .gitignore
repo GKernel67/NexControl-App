@@ -1,0 +1,26 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+captures/
+*.keystore
+!debug.keystore
+
+# Play upload key (never commit)
+keystore.properties
+*.jks
+
+# Keys, secrets and local settings (never commit)
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+google-services.json
+.claude/
+*.apk
+*.aab

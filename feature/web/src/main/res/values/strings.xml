@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="web_reload">Reload</string>
+    <string name="web_open_external">Open in browser</string>
+    <string name="web_not_found">This web page no longer exists.</string>
+    <string name="web_cleartext_blocked">Plain HTTP to a non-local address is blocked. Use HTTPS or enable the unencrypted-connection option in this page\'s advanced settings.</string>
+    <string name="web_load_error">Could not load the page: %1$s</string>
+    <string name="web_ssl_error">The certificate could not be read, so the page was not loaded.</string>
+    <string name="web_retry">Retry</string>
+    <string name="web_stop">Stop</string>
+    <string name="web_history_back">Page back</string>
+    <string name="web_history_forward">Page forward</string>
+    <string name="web_secure">Secure connection</string>
+    <string name="web_not_secure">Not secure</string>
+    <string name="web_download_failed">The download could not be started.</string>
+    <string name="web_cert_rejected">The certificate was not trusted, so the page was not loaded.</string>
+    <string name="web_cert_title">Trust this certificate?</string>
+    <string name="web_cert_message">%1$s presented a certificate that Android does not trust (%2$s). If you recognise the fingerprint below, trust it to continue. Future visits will only be accepted with this exact certificate.</string>
+    <string name="web_cert_trust">Trust this certificate</string>
+    <string name="web_cert_changed_title">Certificate changed</string>
+    <string name="web_cert_changed_message">%1$s presented a different certificate than the one you trusted before. This can mean the server was reinstalled — or that someone is intercepting the connection.</string>
+    <string name="web_cert_previous">Trusted before</string>
+    <string name="web_cert_presented">Presented now</string>
+    <string name="web_cert_replace">Replace and trust</string>
+    <string name="web_cert_subject">Subject</string>
+    <string name="web_cert_issuer">Issuer</string>
+    <string name="web_cert_sans">Alternative names</string>
+    <string name="web_cert_valid">Valid</string>
+    <string name="web_problem_untrusted">self-signed or unknown issuer</string>
+    <string name="web_problem_hostname">the name does not match the address</string>
+    <string name="web_problem_expired">the certificate has expired</string>
+    <string name="web_problem_not_yet_valid">the certificate is not valid yet</string>
+    <string name="web_problem_invalid">the certificate is invalid</string>
+</resources>
